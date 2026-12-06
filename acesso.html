@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Acesso do cliente — Certame360</title>
+<meta name="description" content="Acesse o Portal Certame360: licitações, prazos, documentos, obras e financeiro da sua empresa em um só lugar.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230B1F3A'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='28' font-weight='700' fill='%23C9A227' text-anchor='middle'%3E360%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--canvas:#FFFFFF;--stone:#F4F2F0;--ink:#0C0A08;--ink2:#6D6C6B;--hair:#E5E7EB;--gold:#C9A227;--navy:#0B1F3A;--r-md:8px;--r-xl:12px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--stone);color:var(--ink);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;flex-direction:column}
+header{background:rgba(255,255,255,.92);border-bottom:1px solid var(--hair)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:700;font-size:19px;text-decoration:none;color:var(--ink)}.logo span{color:var(--gold)}
+.back{color:var(--ink2);text-decoration:none;font-size:14px}
+main{flex:1;display:flex;align-items:center;justify-content:center;padding:48px 24px}
+.card{background:var(--canvas);border:1px solid var(--hair);border-radius:var(--r-xl);max-width:440px;width:100%;padding:36px 32px}
+.eyebrow{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);font-weight:600}
+h1{font-size:26px;font-weight:600;letter-spacing:-.015em;margin:8px 0 6px}
+.sub{color:var(--ink2);font-size:15px;margin-bottom:24px}
+.tabs{display:flex;background:var(--stone);border-radius:var(--r-md);padding:4px;margin-bottom:24px}
+.tabs button{flex:1;border:0;background:transparent;padding:10px;font:inherit;font-weight:600;font-size:14px;border-radius:6px;cursor:pointer;color:var(--ink2)}
+.tabs button.on{background:var(--canvas);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+label{display:block;font-size:13px;font-weight:600;margin:14px 0 6px}
+input,select{width:100%;height:44px;padding:0 12px;border:1px solid var(--hair);border-radius:var(--r-md);font:inherit;font-size:15px;background:var(--canvas)}
+input:focus,select:focus{outline:2px solid var(--gold);outline-offset:1px}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;height:48px;margin-top:22px;border:0;border-radius:var(--r-md);background:var(--gold);color:var(--ink);font:inherit;font-weight:600;font-size:15px;cursor:pointer;text-decoration:none}
+.btn:hover{filter:brightness(1.05)}
+.note{font-size:13px;color:var(--ink2);margin-top:16px}
+.hidden{display:none}
+footer{padding:24px;text-align:center;color:var(--ink2);font-size:13px}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="logo" href="index.html">CERTAME<span>360</span></a><a class="back" href="index.html">← Voltar ao site</a></div></header>
+<main>
+<div class="card">
+ <p class="eyebrow">Portal Certame360</p>
+ <h1>Acesso do cliente</h1>
+ <p class="sub">Licitações, prazos, documentos, obras e financeiro da sua empresa em um só lugar.</p>
+ <div class="tabs">
+  <button id="tab-login" class="on" type="button">Entrar</button>
+  <button id="tab-cadastro" type="button">Solicitar cadastro</button>
+ </div>
+ <form id="form-login">
+  <label for="login-email">E-mail de acesso</label>
+  <input id="login-email" type="email" required placeholder="voce@empresa.com.br" autocomplete="email">
+  <label for="login-empresa">Empresa</label>
+  <input id="login-empresa" type="text" required placeholder="Nome da empresa">
+  <button class="btn" type="submit">Receber acesso no WhatsApp</button>
+  <p class="note">O acesso ao Portal é individual, com login e senha próprios por usuário. Ao enviar, nossa equipe confirma seu cadastro e libera seu acesso pelo WhatsApp.</p>
+ </form>
+ <form id="form-cadastro" class="hidden">
+  <label for="cad-nome">Seu nome</label>
+  <input id="cad-nome" type="text" required placeholder="Nome completo">
+  <label for="cad-empresa">Empresa</label>
+  <input id="cad-empresa" type="text" required placeholder="Razão social ou nome fantasia">
+  <label for="cad-cnpj">CNPJ</label>
+  <input id="cad-cnpj" type="text" placeholder="00.000.000/0001-00">
+  <label for="cad-email">E-mail</label>
+  <input id="cad-email" type="email" required placeholder="voce@empresa.com.br">
+  <label for="cad-tel">WhatsApp (DDD + número)</label>
+  <input id="cad-tel" type="tel" required placeholder="(00) 90000-0000">
+  <label for="cad-perfil">Sua empresa já vende ao governo?</label>
+  <select id="cad-perfil">
+   <option>Nunca licitou</option>
+   <option>Já tentou e perdeu</option>
+   <option>Ganha, mas sofre com papel e prazo</option>
+   <option>Quer escalar</option>
+  </select>
+  <button class="btn" type="submit">Solicitar cadastro pelo WhatsApp</button>
+  <p class="note">Recebemos sua solicitação, fazemos o diagnóstico da empresa e criamos os acessos da sua equipe ao Portal.</p>
+ </form>
+</div>
+</main>
+<footer>© 2026 Certame360 · Sapiens Parque, Florianópolis/SC · (94) 99189-3033</footer>
+<script>
+const WA='5594991893033';
+const tL=document.getElementById('tab-login'),tC=document.getElementById('tab-cadastro');
+const fL=document.getElementById('form-login'),fC=document.getElementById('form-cadastro');
+function show(login){tL.classList.toggle('on',login);tC.classList.toggle('on',!login);fL.classList.toggle('hidden',!login);fC.classList.toggle('hidden',login);}
+tL.onclick=()=>show(true);tC.onclick=()=>show(false);
+fL.onsubmit=e=>{e.preventDefault();const em=document.getElementById('login-email').value.trim(),emp=document.getElementById('login-empresa').value.trim();const msg=`Olá, sou cliente Certame360 e quero acessar o Portal.%0AEmpresa: ${encodeURIComponent(emp)}%0AE-mail de acesso: ${encodeURIComponent(em)}`;window.open(`https://wa.me/${WA}?text=${msg}`,'_blank');};
+fC.onsubmit=e=>{e.preventDefault();const v=id=>document.getElementById(id).value.trim();const msg=`Olá, quero solicitar cadastro no Portal Certame360.%0ANome: ${encodeURIComponent(v('cad-nome'))}%0AEmpresa: ${encodeURIComponent(v('cad-empresa'))}%0ACNPJ: ${encodeURIComponent(v('cad-cnpj'))}%0AE-mail: ${encodeURIComponent(v('cad-email'))}%0AWhatsApp: ${encodeURIComponent(v('cad-tel'))}%0APerfil: ${encodeURIComponent(v('cad-perfil'))}`;window.open(`https://wa.me/${WA}?text=${msg}`,'_blank');};
+</script>
+</body>
+</html>
