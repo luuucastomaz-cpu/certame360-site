@@ -179,6 +179,11 @@ img{max-width:100%}
 form input:focus,form select:focus,form textarea:focus,.tool input:focus{border-color:#2563EB;outline:3px solid rgba(37,99,235,.18);outline-offset:1px}
 .gov-cta{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap}
 .trust-note{margin-top:16px;color:var(--ink2);font-size:14px;max-width:760px}
+.ig-band img{height:auto!important;object-fit:contain}
+
+/* ===== Desktop de verdade ===== */
+.wrap{max-width:1320px}
+@media(min-width:1100px){.ig-band{grid-template-columns:1.35fr .65fr;padding:52px}.hero-grid{gap:64px}section{padding:104px 0}}
 </style>
 </head>
 <body id="topo">
@@ -432,7 +437,7 @@ form input:focus,form select:focus,form textarea:focus,.tool input:focus{border-
      <a class="btn btn-outline" href="https://instagram.com/certame360" target="_blank" rel="noopener">@certame360</a>
     </div>
    </div>
-   <img src="logo-branca.png" width="1581" height="869" loading="lazy" decoding="async" alt="Certame360 — Licitações de ponta a ponta" style="width:100%;max-width:340px;justify-self:center">
+   <img src="logo-branca.png" width="1581" height="869" loading="lazy" decoding="async" alt="Certame360 — Licitações de ponta a ponta" style="width:auto;max-width:min(340px,100%);height:auto;max-height:230px;object-fit:contain;justify-self:center;align-self:center">
   </div>
  </div>
 </section>
