@@ -5,8 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Acesso do cliente — Certame360</title>
 <meta name="description" content="Acesse o Portal Certame360: licitações, prazos, documentos, obras e financeiro da sua empresa em um só lugar.">
+<meta name="robots" content="noindex,follow">
+<meta name="theme-color" content="#0A1428">
+<link rel="canonical" href="https://certame360.com.br/acesso.html">
 <link rel="icon" type="image/png" href="icone.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--canvas:#FFFFFF;--stone:#F4F5F7;--ink:#0C1424;--ink2:#5B6577;--hair:#E4E8F0;--gold:#F59E0B;--navy:#0A1428;--r-md:8px;--r-xl:14px}
@@ -27,7 +31,8 @@ h1{font-size:26px;font-weight:600;letter-spacing:-.015em;margin:8px 0 6px}
 .tabs button.on{background:var(--canvas);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.08)}
 label{display:block;font-size:13px;font-weight:600;margin:14px 0 6px}
 input,select{width:100%;height:44px;padding:0 12px;border:1px solid var(--hair);border-radius:var(--r-md);font:inherit;font-size:15px;background:var(--canvas)}
-input:focus,select:focus{outline:2px solid var(--gold);outline-offset:1px}
+input:focus,select:focus{outline:3px solid rgba(37,99,235,.25);border-color:#2563EB;outline-offset:1px}
+:focus-visible{outline:3px solid #2563EB;outline-offset:3px}
 .btn{display:flex;align-items:center;justify-content:center;width:100%;height:48px;margin-top:22px;border:0;border-radius:var(--r-md);background:var(--gold);color:var(--ink);font:inherit;font-weight:600;font-size:15px;cursor:pointer;text-decoration:none}
 .btn:hover{filter:brightness(1.05)}
 .note{font-size:13px;color:var(--ink2);margin-top:16px}
@@ -36,7 +41,7 @@ footer{padding:24px;text-align:center;color:#9FB0CC;font-size:13px}
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><a href="index.html" aria-label="Certame360"><img class="logo-img" src="logo.png" alt="Certame360 — Licitações de ponta a ponta"></a><a class="back" href="index.html">← Voltar ao site</a></div></header>
+<header><div class="wrap nav"><a href="index.html" aria-label="Certame360"><img class="logo-img" src="logo.png" width="2280" height="600" decoding="async" alt="Certame360 — Licitações de ponta a ponta"></a><a class="back" href="index.html">← Voltar ao site</a></div></header>
 <main>
 <div class="card">
  <p class="eyebrow">Portal Certame360</p>
@@ -50,21 +55,21 @@ footer{padding:24px;text-align:center;color:#9FB0CC;font-size:13px}
   <label for="login-email">E-mail de acesso</label>
   <input id="login-email" type="email" required placeholder="voce@empresa.com.br" autocomplete="email">
   <label for="login-empresa">Empresa</label>
-  <input id="login-empresa" type="text" required placeholder="Nome da empresa">
+  <input id="login-empresa" type="text" required placeholder="Nome da empresa" autocomplete="organization">
   <button class="btn" type="submit">Receber acesso no WhatsApp</button>
   <p class="note">Já é cliente? <a href="https://app.certame360.com.br" style="color:var(--navy);font-weight:600">Entre direto no Portal</a>. O acesso ao Portal é individual, com login e senha próprios por usuário. Ao enviar, nossa equipe confirma seu cadastro e libera seu acesso pelo WhatsApp.</p>
  </form>
  <form id="form-cadastro" class="hidden">
   <label for="cad-nome">Seu nome</label>
-  <input id="cad-nome" type="text" required placeholder="Nome completo">
+  <input id="cad-nome" type="text" required placeholder="Nome completo" autocomplete="name">
   <label for="cad-empresa">Empresa</label>
-  <input id="cad-empresa" type="text" required placeholder="Razão social ou nome fantasia">
+  <input id="cad-empresa" type="text" required placeholder="Razão social ou nome fantasia" autocomplete="organization">
   <label for="cad-cnpj">CNPJ</label>
   <input id="cad-cnpj" type="text" placeholder="00.000.000/0001-00">
   <label for="cad-email">E-mail</label>
-  <input id="cad-email" type="email" required placeholder="voce@empresa.com.br">
+  <input id="cad-email" type="email" required placeholder="voce@empresa.com.br" autocomplete="email">
   <label for="cad-tel">WhatsApp (DDD + número)</label>
-  <input id="cad-tel" type="tel" required placeholder="(00) 90000-0000">
+  <input id="cad-tel" type="tel" required placeholder="(00) 90000-0000" autocomplete="tel" inputmode="tel">
   <label for="cad-perfil">Sua empresa já vende ao governo?</label>
   <select id="cad-perfil">
    <option>Nunca licitou</option>

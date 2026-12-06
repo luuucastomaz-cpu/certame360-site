@@ -1,0 +1,18 @@
+{
+  "name": "Certame360 — Licitações de ponta a ponta",
+  "short_name": "Certame360",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0A1428",
+  "theme_color": "#0A1428",
+  "icons": [
+    {
+      "src": "icone.png",
+      "sizes": "1200x1200",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://certame360.com.br/sitemap.xml
