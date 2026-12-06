@@ -12,136 +12,162 @@
 <meta property="og:image" content="https://certame360.com.br/og.png">
 <meta property="og:locale" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230B1F3A'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='28' font-weight='700' fill='%23C9A227' text-anchor='middle'%3E360%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="icone.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--canvas:#FFFFFF;--stone:#F4F2F0;--ink:#0C0A08;--ink2:#6D6C6B;--hair:#E5E7EB;--hair2:#D2CECB;--gold:#C9A227;--gold-ink:#0C0A08;--navy:#0B1F3A;--charcoal:#1A1919;--r-sm:6px;--r-md:8px;--r-xl:12px}
+:root{--navy:#0A1428;--navy2:#101E38;--orange:#F59E0B;--orange2:#F5A623;--canvas:#FFFFFF;--stone:#F4F5F7;--ink:#0C1424;--ink2:#5B6577;--hair:#E4E8F0;--r-sm:6px;--r-md:8px;--r-xl:14px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:Inter,system-ui,sans-serif;background:var(--canvas);color:var(--ink);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
 .num{font-variant-numeric:tabular-nums}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-.eyebrow{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);font-weight:600}
-h1{font-size:clamp(38px,6vw,64px);line-height:1.04;font-weight:600;letter-spacing:-.02em}
-h2{font-size:clamp(28px,4vw,44px);line-height:1.12;font-weight:600;letter-spacing:-.015em}
-h3{font-size:20px;font-weight:600;letter-spacing:-.01em}
+.eyebrow{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--orange);font-weight:700}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.04;font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(28px,4vw,44px);line-height:1.12;font-weight:800;letter-spacing:-.015em}
+h3{font-size:20px;font-weight:700;letter-spacing:-.01em}
 .two-tone .dim{color:var(--ink2)}
-.lead{font-size:18px;color:var(--ink2);max-width:640px}
+.lead{font-size:18px;color:#C7D0E0;max-width:640px}
 section{padding:96px 0}
 .sec-head{max-width:720px;margin-bottom:48px}
 .sec-head p{color:var(--ink2);margin-top:14px;font-size:17px}
-header{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--hair);z-index:50}
-.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{font-weight:700;font-size:19px;letter-spacing:-.01em}.logo span{color:var(--gold)}
-.menu{display:flex;gap:28px;align-items:center}
-.menu a{color:var(--ink);text-decoration:none;font-size:14px}
-.menu a:hover{color:var(--ink2)}
-.btn{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 20px;border-radius:var(--r-sm);font-size:15px;font-weight:500;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:filter .2s,transform .2s}
-.btn:hover{filter:brightness(1.05);transform:translateY(-1px)}
-.btn-gold{background:var(--gold);color:var(--gold-ink)}
-.btn-dark{background:var(--charcoal);color:#fff}
+header{position:sticky;top:0;background:#0E1626;border-bottom:1px solid #1C2C4A;z-index:50}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo-img{height:42px;width:auto;display:block}
+.menu{display:flex;gap:24px;align-items:center}
+.menu a{color:#D7DEEB;text-decoration:none;font-size:14px;font-weight:500}
+.menu a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 20px;border-radius:var(--r-sm);font-size:15px;font-weight:600;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:filter .2s,transform .2s}
+.btn:hover{filter:brightness(1.07);transform:translateY(-1px)}
+.btn-gold{background:var(--orange);color:#14100A}
+.btn-dark{background:var(--navy);color:#fff}
 .btn-soft{background:var(--stone);color:var(--ink)}
+.btn-outline{background:transparent;border-color:#33456B;color:#fff}
 .btn-lg{height:52px;padding:0 26px;border-radius:var(--r-md);font-size:16px}
-@media(max-width:820px){.menu a:not(.btn){display:none}}
-.hero{padding:88px 0 72px}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+@media(max-width:900px){.menu a:not(.btn){display:none}}
+.hero{background:radial-gradient(900px 480px at 85% -10%,#1B2F57 0%,transparent 60%),var(--navy);color:#fff;padding:88px 0 72px;position:relative;overflow:hidden}
+.hero .wm{position:absolute;right:-120px;bottom:-160px;width:560px;opacity:.10;pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;position:relative}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
 .hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
-.hero-note{margin-top:18px;font-size:14px;color:var(--ink2)}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--hair);border:1px solid var(--hair);border-radius:var(--r-xl);overflow:hidden;margin-top:56px}
-.stat{background:var(--canvas);padding:26px 22px}
-.stat b{font-size:30px;font-weight:600;letter-spacing:-.02em;display:block}
-.stat span{font-size:13px;color:var(--ink2)}
-.panel{background:var(--stone);border:1px solid var(--hair2);border-radius:var(--r-xl);padding:22px}
+.hero-note{margin-top:18px;font-size:14px;color:#9FB0CC}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#1C2C4A;border:1px solid #1C2C4A;border-radius:var(--r-xl);overflow:hidden;margin-top:56px;position:relative}
+.stat{background:var(--navy2);padding:26px 22px}
+.stat b{font-size:30px;font-weight:800;letter-spacing:-.02em;display:block;color:#fff}
+.stat b em{font-style:normal;color:var(--orange)}
+.stat span{font-size:13px;color:#9FB0CC}
+.panel{background:rgba(255,255,255,.04);border:1px solid #26395F;border-radius:var(--r-xl);padding:22px}
 .panel-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
-.panel-head b{font-size:14px}
-.live{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--ink2)}
-.live i{width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block}
-.row{display:flex;justify-content:space-between;align-items:center;background:var(--canvas);border:1px solid var(--hair);border-radius:var(--r-md);padding:12px 14px;margin-bottom:8px;font-size:14px}
-.row small{color:var(--ink2);display:block;font-size:12px}
-.chip{font-size:11px;font-weight:600;padding:4px 9px;border-radius:999px;white-space:nowrap}
-.chip-ok{background:#E7F6EC;color:#137333}.chip-warn{background:#FDF3E0;color:#8A5A00}.chip-info{background:#EAF0FE;color:#1D4ED8}
-.marquee{border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);padding:18px 0;overflow:hidden}
-.marquee-track{display:flex;gap:56px;white-space:nowrap;animation:scroll 30s linear infinite;color:var(--ink2);font-size:14px;font-weight:500}
+.panel-head b{font-size:14px;color:#fff}
+.live{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:#9FB0CC}
+.live i{width:8px;height:8px;border-radius:50%;background:#22C55E;display:inline-block}
+.row{display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,.05);border:1px solid #26395F;border-radius:var(--r-md);padding:12px 14px;margin-bottom:8px;font-size:14px;color:#E8EDF7}
+.row small{color:#9FB0CC;display:block;font-size:12px}
+.chip{font-size:11px;font-weight:700;padding:4px 9px;border-radius:999px;white-space:nowrap}
+.chip-ok{background:#123B26;color:#4ADE80}.chip-warn{background:#3D2C08;color:#FBBF24}.chip-info{background:#14294F;color:#93C5FD}
+.marquee{border-bottom:1px solid var(--hair);padding:18px 0;overflow:hidden;background:var(--canvas)}
+.marquee-track{display:flex;gap:56px;white-space:nowrap;animation:scroll 30s linear infinite;color:var(--ink2);font-size:14px;font-weight:600}
 @keyframes scroll{to{transform:translateX(-50%)}}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 @media(max-width:900px){.grid3,.grid2{grid-template-columns:1fr}}
-.card{background:var(--stone);border:1px solid var(--hair2);border-radius:var(--r-xl);padding:28px}
+.card{background:var(--stone);border:1px solid var(--hair);border-radius:var(--r-xl);padding:28px}
 .card p{color:var(--ink2);font-size:15px;margin-top:8px}
-.card .big{font-size:34px;font-weight:600;letter-spacing:-.02em}
+.card .big{font-size:34px;font-weight:800;letter-spacing:-.02em;color:var(--navy)}
+.card .big em{font-style:normal;color:var(--orange)}
 .white-card{background:var(--canvas);border:1px solid var(--hair);border-radius:var(--r-xl);padding:28px}
-.tool{background:var(--stone);border:1px solid var(--hair2);border-radius:var(--r-xl);padding:32px}
+.tool{background:var(--canvas);border:1px solid var(--hair);border-radius:var(--r-xl);padding:32px}
 .tool label{font-size:13px;color:var(--ink2);display:block;margin:18px 0 6px}
-.tool input[type=range]{width:100%;accent-color:var(--gold)}
-.tool input[type=number],.tool input[type=text]{width:100%;height:48px;border:1px solid var(--hair2);border-radius:var(--r-md);padding:0 14px;font-size:16px;background:var(--canvas)}
+.tool input[type=range]{width:100%;accent-color:var(--orange)}
+.tool input[type=number],.tool input[type=text]{width:100%;height:48px;border:1px solid var(--hair);border-radius:var(--r-md);padding:0 14px;font-size:16px;background:var(--canvas)}
 .tool-out{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
-.out{background:var(--canvas);border:1px solid var(--hair);border-radius:var(--r-md);padding:16px}
-.out b{font-size:22px;font-weight:600;display:block}
+.out{background:var(--stone);border:1px solid var(--hair);border-radius:var(--r-md);padding:16px}
+.out b{font-size:22px;font-weight:800;display:block;color:var(--navy)}
 .out span{font-size:12px;color:var(--ink2)}
 .bar{height:10px;background:var(--hair);border-radius:999px;overflow:hidden;margin-top:14px}
-.bar i{display:block;height:100%;background:var(--gold);border-radius:999px;transition:width .4s}
+.bar i{display:block;height:100%;background:var(--orange);border-radius:999px;transition:width .4s}
 .verdict{margin-top:16px;font-size:15px}
 .steps{display:grid;grid-template-columns:280px 1fr;gap:16px}
 @media(max-width:820px){.steps{grid-template-columns:1fr}}
-.step-btn{display:block;width:100%;text-align:left;background:var(--canvas);border:1px solid var(--hair);border-radius:var(--r-md);padding:14px 16px;font-size:15px;cursor:pointer;margin-bottom:8px;font-family:inherit}
-.step-btn.active{background:var(--charcoal);color:#fff;border-color:var(--charcoal)}
-.step-panel{background:var(--stone);border:1px solid var(--hair2);border-radius:var(--r-xl);padding:32px}
+.step-btn{display:block;width:100%;text-align:left;background:var(--canvas);border:1px solid var(--hair);border-radius:var(--r-md);padding:14px 16px;font-size:15px;cursor:pointer;margin-bottom:8px;font-family:inherit;font-weight:600}
+.step-btn.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+.step-panel{background:var(--stone);border:1px solid var(--hair);border-radius:var(--r-xl);padding:32px}
 .step-panel p{color:var(--ink2);margin-top:10px}
-.price{font-size:36px;font-weight:600;letter-spacing:-.02em}
+.price{font-size:36px;font-weight:800;letter-spacing:-.02em;color:var(--navy)}
 .price small{font-size:14px;color:var(--ink2);font-weight:400}
 .feat{list-style:none;margin-top:16px}
 .feat li{padding:7px 0;border-top:1px solid var(--hair);font-size:14.5px;color:var(--ink2)}
-.feat li b{color:var(--ink);font-weight:500}
-.featured{border:2px solid var(--gold)}
-.tag{display:inline-block;background:var(--gold);color:var(--gold-ink);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:14px}
-.quiz-opt{display:block;width:100%;text-align:left;background:var(--canvas);border:1px solid var(--hair2);border-radius:var(--r-md);padding:14px 16px;margin-bottom:8px;font-size:15px;cursor:pointer;font-family:inherit}
-.quiz-opt:hover{border-color:var(--gold)}
+.feat li b{color:var(--ink);font-weight:600}
+.featured{border:2px solid var(--orange)}
+.tag{display:inline-block;background:var(--orange);color:#14100A;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:14px}
+.quiz-opt{display:block;width:100%;text-align:left;background:var(--canvas);border:1px solid var(--hair);border-radius:var(--r-md);padding:14px 16px;margin-bottom:8px;font-size:15px;cursor:pointer;font-family:inherit}
+.quiz-opt:hover{border-color:var(--orange)}
 details{border-top:1px solid var(--hair);padding:18px 0}
 details:last-child{border-bottom:1px solid var(--hair)}
-summary{font-weight:600;cursor:pointer;font-size:16px}
+summary{font-weight:700;cursor:pointer;font-size:16px}
 details p{color:var(--ink2);margin-top:10px;font-size:15px}
 form{display:grid;gap:12px}
-form input,form select,form textarea{height:50px;border:1px solid var(--hair2);border-radius:var(--r-md);padding:0 14px;font-size:15px;font-family:inherit;background:var(--canvas)}
+form input,form select,form textarea{height:50px;border:1px solid var(--hair);border-radius:var(--r-md);padding:0 14px;font-size:15px;font-family:inherit;background:var(--canvas)}
 form textarea{height:96px;padding:14px}
-footer{background:var(--charcoal);color:#fff;padding:80px 0 40px;border-radius:24px 24px 0 0}
-footer p,footer a{color:#A3A3A3;font-size:14px}
+.map-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center}
+@media(max-width:900px){.map-wrap{grid-template-columns:1fr}}
+.map-box{background:var(--navy);border-radius:var(--r-xl);padding:28px}
+.legend{display:grid;gap:12px}
+.legend .li{display:flex;gap:12px;align-items:flex-start;background:var(--stone);border:1px solid var(--hair);border-radius:var(--r-md);padding:14px 16px}
+.legend .dot{width:12px;height:12px;border-radius:50%;margin-top:5px;flex:none}
+.legend b{display:block}
+.legend span{color:var(--ink2);font-size:14px}
+.news-card{display:flex;flex-direction:column;background:var(--canvas);border:1px solid var(--hair);border-radius:var(--r-xl);padding:24px}
+.news-card .src{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--orange)}
+.news-card h3{font-size:17px;margin:8px 0}
+.news-card p{color:var(--ink2);font-size:14px;flex:1}
+.news-card a{margin-top:14px;color:var(--navy);font-weight:700;font-size:14px;text-decoration:none}
+.news-card a:hover{color:var(--orange)}
+.news-date{font-size:12px;color:var(--ink2)}
+.partner{display:flex;flex-direction:column;align-items:flex-start}
+.partner img{height:34px;width:auto;margin-bottom:12px}
+.ig-band{background:linear-gradient(120deg,var(--navy) 55%,#3A2A08);color:#fff;border-radius:var(--r-xl);padding:40px;display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center}
+@media(max-width:820px){.ig-band{grid-template-columns:1fr}}
+.ig-band p{color:#C7D0E0;margin-top:10px}
+footer{background:var(--navy);color:#fff;padding:80px 0 40px}
+footer p,footer a{color:#9FB0CC;font-size:14px}
 footer a{text-decoration:none}footer a:hover{color:#fff}
 .foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
 @media(max-width:820px){.foot-grid{grid-template-columns:1fr}}
+.foot-logo{height:52px;width:auto}
 .sticky-wa{position:fixed;right:18px;bottom:18px;z-index:60;display:none}
-@media(max-width:820px){.sticky-wa{display:block}}
+@media(max-width:820px){.sticky-wa{display:inline-flex}}
 .reveal{opacity:0;transform:translateY(12px);transition:opacity .55s cubic-bezier(.22,.61,.36,1),transform .55s cubic-bezier(.22,.61,.36,1)}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.reveal{transition:none;opacity:1;transform:none}.marquee-track{animation:none}}
 table{width:100%;border-collapse:collapse;font-size:14.5px}
 th,td{padding:12px 10px;border-top:1px solid var(--hair);text-align:left}
-th{color:var(--ink2);font-weight:500;font-size:13px}
+th{color:var(--ink2);font-weight:600;font-size:13px}
 </style>
 </head>
 <body>
 <header>
  <div class="wrap nav">
-  <div class="logo">CERTAME<span>360</span></div>
+  <a href="#" aria-label="Certame360"><img class="logo-img" src="logo.png" alt="Certame360 — Licitações de ponta a ponta"></a>
   <nav class="menu">
-   <a href="#metodo">Método</a><a href="#exito">Êxito 2,5%</a><a href="#produtos">Produtos</a><a href="#investimento">Investimento</a><a href="#faq">Perguntas</a>
-   <a class="btn btn-soft" href="https://app.certame360.com.br">Entrar</a>
+   <a href="#metodo">Método</a><a href="#portfolio">Portfólio</a><a href="#radar">Radar</a><a href="#produtos">Produtos</a><a href="#investimento">Investimento</a>
+   <a class="btn btn-outline" href="https://app.certame360.com.br">Entrar</a>
    <a class="btn btn-gold" href="https://wa.me/5594991893033?text=Ol%C3%A1%2C%20quero%20o%20diagn%C3%B3stico%20da%20minha%20empresa%20para%20licita%C3%A7%C3%B5es" target="_blank" rel="noopener">Pedir diagnóstico</a>
   </nav>
  </div>
 </header>
 
 <section class="hero">
+ <img class="wm" src="logo-branca.png" alt="" aria-hidden="true">
  <div class="wrap">
   <div class="hero-grid">
    <div>
     <p class="eyebrow">Licitações de ponta a ponta</p>
-    <h1 class="two-tone" style="margin-top:16px">Vender para o governo é método, <span class="dim">não sorte.</span></h1>
+    <h1 style="margin-top:16px">Vender para o governo é método, <span style="color:var(--orange)">não sorte.</span></h1>
     <p class="lead" style="margin-top:20px">A Certame360 opera a licitação inteira da sua empresa: captação, documentos, proposta, disputa, habilitação, recurso e contrato. E ganha quando você recebe.</p>
     <div class="hero-ctas">
      <a class="btn btn-gold btn-lg" href="https://wa.me/5594991893033?text=Ol%C3%A1%2C%20quero%20o%20diagn%C3%B3stico%20da%20minha%20empresa%20para%20licita%C3%A7%C3%B5es" target="_blank" rel="noopener">Pedir diagnóstico da minha empresa</a>
-     <a class="btn btn-soft btn-lg" href="#produtos">Ver produtos digitais</a>
+     <a class="btn btn-outline btn-lg" href="#produtos">Ver produtos digitais</a>
     </div>
     <p class="hero-note">Base no Sapiens Parque, Florianópolis/SC · Atendimento em todo o Brasil · Reunião inicial de 20 minutos sem custo</p>
    </div>
@@ -155,9 +181,9 @@ th{color:var(--ink2);font-weight:500;font-size:13px}
    </div>
   </div>
   <div class="stats">
-   <div class="stat"><b class="num">R$ 20 mi+</b><span>em contratos ganhos para um cliente no último mês</span></div>
-   <div class="stat"><b class="num">2,5%</b><span>de êxito, só sobre o valor efetivamente recebido</span></div>
-   <div class="stat"><b class="num">61</b><span>participações previstas em 12 meses por cliente</span></div>
+   <div class="stat"><b class="num">R$ <em>20 mi+</em></b><span>em contratos ganhos para um cliente no último mês</span></div>
+   <div class="stat"><b class="num"><em>2,5%</em></b><span>de êxito, só sobre o valor efetivamente recebido</span></div>
+   <div class="stat"><b class="num"><em>61</em></b><span>participações previstas em 12 meses por cliente</span></div>
   </div>
  </div>
 </section>
@@ -166,13 +192,16 @@ th{color:var(--ink2);font-weight:500;font-size:13px}
  <span>PNCP</span><span>Compras.gov</span><span>BLL</span><span>Licitanet</span><span>BNC</span><span>Portal de Compras Públicas</span><span>Licitar Digital</span><span>e-lic SC</span>
 </div></div>
 
-<section id="prova">
+<section id="portfolio">
  <div class="wrap">
-  <div class="sec-head"><p class="eyebrow">Prova</p><h2 class="two-tone">Operação real, <span class="dim">número real.</span></h2></div>
+  <div class="sec-head"><p class="eyebrow">Portfólio</p><h2 class="two-tone">Operação real, <span class="dim">número real.</span></h2><p>Resultados da esteira Certame360, apresentados de forma anonimizada, como manda o sigilo de cada cliente.</p></div>
   <div class="grid3">
-   <div class="card"><p class="big num">R$ 5,7 mi</p><p>em contratos de obras públicas acompanhados de perto, do edital à medição.</p></div>
-   <div class="card"><p class="big num">R$ 65 mi</p><p>em valores licitados analisados pela esteira de triagem e proposta.</p></div>
-   <div class="card"><p class="big num">124</p><p>editais analisados com recomendação escrita de participar ou não participar.</p></div>
+   <div class="card"><p class="big num">R$ <em>20 mi+</em></p><p>em contratos de licitações ganhos para um cliente no último mês, do edital ao contrato assinado.</p></div>
+   <div class="card"><p class="big num">R$ <em>65 mi</em></p><p>em valores licitados analisados pela esteira de triagem, proposta e disputa.</p></div>
+   <div class="card"><p class="big num">R$ <em>5,7 mi</em></p><p>em contratos de obras públicas acompanhados de perto, do edital à medição.</p></div>
+   <div class="card"><p class="big num"><em>124</em></p><p>editais analisados com recomendação escrita de participar ou não participar.</p></div>
+   <div class="card"><p class="big num"><em>18</em></p><p>licitações conduzidas em disputa com preço defendido e recurso no prazo.</p></div>
+   <div class="card"><p class="big num"><em>61</em></p><p>participações previstas em 12 meses por cliente, com ritmo de 6 disputas por mês.</p></div>
   </div>
   <div class="grid3" style="margin-top:16px">
    <div class="white-card"><h3>Pato Branco/PR</h3><p style="color:var(--ink2);margin-top:8px">Concorrência de R$ 2,46 milhões declarada deserta: terminal pronto desde 2022 e sem funcionar. Quem está preparado, leva.</p></div>
@@ -182,11 +211,37 @@ th{color:var(--ink2);font-weight:500;font-size:13px}
  </div>
 </section>
 
-<section id="exito" style="background:var(--stone);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)">
+<section id="atuacao" style="background:var(--stone);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)">
+ <div class="wrap">
+  <div class="sec-head"><p class="eyebrow">Onde atuamos</p><h2 class="two-tone">Todo o Brasil, <span class="dim">do edital à obra.</span></h2><p>Captação diária nos portais nacionais e regionais, com foco em infraestrutura: estradas, pontes e aeroportos.</p></div>
+  <div class="map-wrap">
+   <div class="map-box">
+    <svg viewBox="0 0 400 380" role="img" aria-label="Mapa estilizado do Brasil com regiões de atuação" style="width:100%;height:auto;display:block">
+     <path d="M150,38 L185,30 L215,42 L250,38 L285,52 L305,68 L318,88 L335,105 L352,122 L368,128 L382,142 L388,162 L380,182 L372,205 L362,228 L352,250 L342,272 L328,292 L305,308 L282,322 L258,338 L238,356 L216,352 L198,332 L184,308 L172,282 L158,256 L140,232 L118,212 L96,192 L84,168 L92,142 L108,116 L124,88 L136,60 Z" fill="#16294D" stroke="#2E4A7A" stroke-width="2"/>
+     <g font-family="Inter,sans-serif" font-size="11" font-weight="700">
+      <circle cx="205" cy="105" r="7" fill="#F59E0B"/><text x="218" y="109" fill="#fff">Norte</text>
+      <circle cx="345" cy="165" r="7" fill="#38BDF8"/><text x="358" y="169" fill="#fff">Nordeste</text>
+      <circle cx="210" cy="215" r="7" fill="#4ADE80"/><text x="223" y="219" fill="#fff">Centro-Oeste</text>
+      <circle cx="300" cy="272" r="7" fill="#F472B6"/><text x="313" y="276" fill="#fff">Sudeste</text>
+      <circle cx="252" cy="322" r="8" fill="#F59E0B" stroke="#fff" stroke-width="2"/><text x="266" y="326" fill="#fff">Sul · base</text>
+     </g>
+    </svg>
+   </div>
+   <div class="legend">
+    <div class="li"><span class="dot" style="background:#F59E0B"></span><div><b>Estradas e pavimentação</b><span>Rodovias, estradas vicinais e obras viárias municipais e estaduais.</span></div></div>
+    <div class="li"><span class="dot" style="background:#38BDF8"></span><div><b>Pontes e obras de arte</b><span>Pontes, bueiros e estruturas de travessia com atestado técnico conferido.</span></div></div>
+    <div class="li"><span class="dot" style="background:#4ADE80"></span><div><b>Aeroportos e aeródromos</b><span>Infraestrutura aeroportuária, balizamento, auxílios à navegação e homologação.</span></div></div>
+    <div class="li"><span class="dot" style="background:#F472B6"></span><div><b>Base em Florianópolis/SC</b><span>Sapiens Parque, com atendimento remoto em todo o país, das 8h às 18h de Brasília.</span></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="exito">
  <div class="wrap">
   <div class="sec-head"><p class="eyebrow">O jogo é o êxito</p><h2 class="two-tone">A gente ganha <span class="dim">quando você recebe.</span></h2><p>A mensalidade cobre a operação. O resultado vem do êxito de 2,5% sobre cada valor efetivamente recebido do contrato, da ata, do aditivo e da prorrogação. Sem recebimento, sem êxito.</p></div>
   <div class="grid2">
-   <div class="tool" style="background:var(--canvas)">
+   <div class="tool">
     <h3>Simulador de êxito</h3>
     <label>Valor recebido do contrato: <b class="num" id="exVal">R$ 1.000.000</b></label>
     <input type="range" id="exRange" min="50000" max="5000000" step="10000" value="1000000">
@@ -197,7 +252,7 @@ th{color:var(--ink2);font-weight:500;font-size:13px}
     </div>
     <p class="verdict">Um contrato de cerca de <b>R$ 80 mil</b> já paga o investimento anual inteiro da assessoria.</p>
    </div>
-   <div class="tool" style="background:var(--canvas)">
+   <div class="tool">
     <h3>Projeção de 12 meses</h3>
     <label>Participações por ano: <b class="num" id="pjPart">61</b></label>
     <input type="range" id="pjPartR" min="12" max="120" step="1" value="61">
@@ -214,7 +269,7 @@ th{color:var(--ink2);font-weight:500;font-size:13px}
     <p class="verdict" style="color:var(--ink2)">É projeção, não garantia. Assessoria é obrigação de meio: método, documento e disputa bem feitos.</p>
    </div>
   </div>
-  <div class="tool" style="background:var(--canvas);margin-top:16px">
+  <div class="tool" style="margin-top:16px">
    <h3>Teste de exequibilidade</h3>
    <div class="grid2" style="gap:16px">
     <div><label>Orçamento do edital (R$)</label><input type="number" id="eqBudget" value="500000"></div>
@@ -225,7 +280,7 @@ th{color:var(--ink2);font-weight:500;font-size:13px}
  </div>
 </section>
 
-<section id="metodo">
+<section id="metodo" style="background:var(--stone);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)">
  <div class="wrap">
   <div class="sec-head"><p class="eyebrow">Método Certame360</p><h2 class="two-tone">Licitações de ponta a ponta <span class="dim">em 8 etapas.</span></h2><p>Clique em cada etapa. A decisão e a assinatura são sempre da sua empresa; a esteira é nossa.</p></div>
   <div class="steps">
@@ -233,9 +288,23 @@ th{color:var(--ink2);font-weight:500;font-size:13px}
    <div class="step-panel"><h3 id="stepTitle"></h3><p id="stepText"></p></div>
   </div>
   <div class="grid3" style="margin-top:40px">
-   <div class="card"><h3>Sigilo por padrão</h3><p>Acesso restrito à equipe da conta, confidencialidade contratual e tratamento de dados conforme a LGPD. Seu preço e seus documentos não circulam.</p></div>
-   <div class="card"><h3>Matriz Go/No-Go</h3><p>Seis perspectivas antes de disputar: edital e Lei 14.133, capacidade de execução, financeiro, contábil, jurídico e estratégia. Participar, participar com ressalvas ou não participar, por escrito.</p></div>
-   <div class="card"><h3>Operação acompanhada</h3><p>Alertas de prazo e certidão, registro de cada disputa, relatório mensal e resposta em até 1 dia útil, das 8h às 18h de Brasília.</p></div>
+   <div class="card" style="background:var(--canvas)"><h3>Sigilo por padrão</h3><p>Acesso restrito à equipe da conta, confidencialidade contratual e tratamento de dados conforme a LGPD. Seu preço e seus documentos não circulam.</p></div>
+   <div class="card" style="background:var(--canvas)"><h3>Matriz Go/No-Go</h3><p>Seis perspectivas antes de disputar: edital e Lei 14.133, capacidade de execução, financeiro, contábil, jurídico e estratégia. Participar, participar com ressalvas ou não participar, por escrito.</p></div>
+   <div class="card" style="background:var(--canvas)"><h3>Operação acompanhada</h3><p>Alertas de prazo e certidão, registro de cada disputa, relatório mensal e resposta em até 1 dia útil, das 8h às 18h de Brasília.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="radar">
+ <div class="wrap">
+  <div class="sec-head"><p class="eyebrow">Radar do mercado</p><h2 class="two-tone">Notícias e leis <span class="dim">que mexem com o seu próximo edital.</span></h2><p>Seleção da equipe Certame360 com fonte e data. É esse radar que alimenta a triagem diária dos clientes.</p></div>
+  <div class="grid3">
+   <article class="news-card"><span class="src">ABASE Sistemas</span><h3>Novos valores da Lei 14.133 entram em vigor em 2026</h3><p>O Decreto 12.807/2025 atualiza os limites da Lei de Licitações: dispensa até R$ 130.984,20 para obras e serviços de engenharia e R$ 65.492,11 para compras e outros serviços.</p><span class="news-date">Publicado em 30/12/2025 · vigência a partir de 01/01/2026</span><a href="https://www.abase.com.br/12706/institucional/novos-valores-para-licitacoes-entram-em-vigor-em-2026/" target="_blank" rel="noopener">Ler na fonte →</a></article>
+   <article class="news-card"><span class="src">Gazeta do Paraná</span><h3>Pregão de R$ 543 milhões em tornozeleiras gera dúvidas</h3><p>Edital do Paraná com teto formado a partir de um único orçamento levanta debate sobre pesquisa de preços e competitividade, temas centrais da Lei 14.133.</p><span class="news-date">02/12/2026</span><a href="https://gazetadoparana.com.br/opiniao/a-empresa-de-que-petraglia-e-diretor-fez-o-preco-do-pregao-de-meio-bilhao-em-tornozeleiras" target="_blank" rel="noopener">Ler na fonte →</a></article>
+   <article class="news-card"><span class="src">TCE-MG</span><h3>Licitação suspensa por risco de restrição à concorrência</h3><p>O Tribunal suspendeu pregão por agrupar produtos de segmentos distintos sem justificativa suficiente, reforçando a regra de parcelamento da Lei 14.133.</p><span class="news-date">25/11/2026</span><a href="https://www.tce.mg.gov.br/Licitacao-e-suspensa-por-risco-de-restricao-a-concorrencia-.html/Noticia/1111629360" target="_blank" rel="noopener">Ler na fonte →</a></article>
+   <article class="news-card"><span class="src">UOL Notícias</span><h3>TRF-1 libera pregão do Senado para compra de 95 iPhones</h3><p>Decisão derrubou liminar que suspendia o pregão de R$ 6 milhões e reacende a discussão sobre especificação de marca e justificativa técnica em editais.</p><span class="news-date">19/11/2026</span><a href="https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/19/trf-1-libera-pregao-do-senado-para-compra-de-95-iphones-por-r-6-milhoes.ghtm" target="_blank" rel="noopener">Ler na fonte →</a></article>
+   <article class="news-card"><span class="src">TCE-MG</span><h3>TCE-MG suspende licitação de R$ 60 milhões para medicamentos</h3><p>Pregão de registro de preços de consórcio intermunicipal foi suspenso após denúncia de irregularidades no edital, com análise técnica em curso.</p><span class="news-date">02/09/2026</span><a href="https://www.tce.mg.gov.br/noticia/Detalhe/1111629135" target="_blank" rel="noopener">Ler na fonte →</a></article>
+   <article class="news-card"><span class="src">Referências oficiais</span><h3>Lei 14.133/2021 e PNCP: as fontes que consultamos todo dia</h3><p>Texto oficial da Lei de Licitações e o Portal Nacional de Contratações Públicas, onde todos os editais devem ser publicados.</p><span class="news-date">Fontes permanentes</span><a href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm" target="_blank" rel="noopener">Lei 14.133 no Planalto →</a><a href="https://pncp.gov.br" target="_blank" rel="noopener">Acessar o PNCP →</a></article>
   </div>
  </div>
 </section>
@@ -243,7 +312,7 @@ th{color:var(--ink2);font-weight:500;font-size:13px}
 <section id="diagnostico" style="background:var(--stone);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)">
  <div class="wrap">
   <div class="sec-head"><p class="eyebrow">Diagnóstico rápido</p><h2 class="two-tone">Em que ponto <span class="dim">sua empresa está?</span></h2></div>
-  <div class="tool" style="background:var(--canvas);max-width:760px">
+  <div class="tool" style="max-width:760px">
    <div id="quiz"></div>
   </div>
  </div>
@@ -284,7 +353,7 @@ th{color:var(--ink2);font-weight:500;font-size:13px}
 
 <section id="equipe">
  <div class="wrap">
-  <div class="sec-head"><p class="eyebrow">Equipe</p><h2 class="two-tone">Quem opera <span class="dim">a sua esteira.</span></h2></div>
+  <div class="sec-head"><p class="eyebrow">Equipe e parceiros</p><h2 class="two-tone">Quem opera <span class="dim">a sua esteira.</span></h2></div>
   <div class="grid3">
    <div class="card"><h3>Eng. Lucas Tomaz Leite</h3><p>Engenheiro civil, CREA-PA. Coordenação de licitações e orçamentos, análise de edital e formação de preço.</p></div>
    <div class="card"><h3>Dra. Eula Perpétua</h3><p>Advogada com mais de 15 anos em licitações: impugnações, recursos e contratos.</p></div>
@@ -292,6 +361,28 @@ th{color:var(--ink2);font-weight:500;font-size:13px}
    <div class="card"><h3>Gabriel Feitosa do Vale Costa</h3><p>Especialista em licitações: habilitação, certidões e portais.</p></div>
    <div class="card"><h3>Agentes Certame360</h3><p>Captação diária, conferência de documentos e alertas de prazo operados por agentes, com decisão humana em cada passo.</p></div>
    <div class="card"><h3>Base</h3><p>Sapiens Parque, Florianópolis/SC. Atendimento em todo o Brasil, das 8h às 18h de Brasília.</p></div>
+  </div>
+  <div class="grid3" style="margin-top:16px">
+   <div class="white-card partner"><img src="icone.png" alt="Símbolo Certame360"><h3>Plataforma Certame360</h3><p style="color:var(--ink2);margin-top:8px">Portal do cliente com licitações, radar de prazos, documentos, obras e financeiro em um só lugar.</p><p style="margin-top:14px"><a class="btn btn-dark" href="https://app.certame360.com.br">Acessar o Portal</a></p></div>
+   <div class="white-card partner"><h3 style="margin-top:34px">Sua empresa aqui</h3><p style="color:var(--ink2);margin-top:8px">Espaço reservado para os próximos clientes da assessoria. O diagnóstico mostra as oportunidades reais do seu segmento antes de qualquer proposta.</p><p style="margin-top:14px"><a class="btn btn-gold" href="https://wa.me/5594991893033?text=Ol%C3%A1%2C%20quero%20o%20diagn%C3%B3stico%20da%20minha%20empresa%20para%20licita%C3%A7%C3%B5es" target="_blank" rel="noopener">Pedir diagnóstico</a></p></div>
+   <div class="white-card partner"><h3 style="margin-top:34px">Parceria comercial</h3><p style="color:var(--ink2);margin-top:8px">Indique uma empresa e ganhe desconto na mensalidade: a indicação reduz a parcela até o piso de R$ 5.525/mês.</p><p style="margin-top:14px"><a class="btn btn-soft" href="https://wa.me/5594991893033?text=Quero%20indicar%20uma%20empresa%20para%20a%20Certame360" target="_blank" rel="noopener">Indicar empresa</a></p></div>
+  </div>
+ </div>
+</section>
+
+<section id="instagram" style="padding-top:0">
+ <div class="wrap">
+  <div class="ig-band">
+   <div>
+    <p class="eyebrow">No Instagram</p>
+    <h2 style="color:#fff;margin-top:10px">Licitação explicada direto na câmera.</h2>
+    <p>Casos reais de edital, erros que inabilitam e o caminho da primeira vitória. Envie <b style="color:#fff">EDITAL</b> na DM e receba o diagnóstico do seu edital em 30 minutos.</p>
+    <div class="hero-ctas">
+     <a class="btn btn-gold" href="https://instagram.com/eng_lucastomaz" target="_blank" rel="noopener">@eng_lucastomaz</a>
+     <a class="btn btn-outline" href="https://instagram.com/certame360" target="_blank" rel="noopener">@certame360</a>
+    </div>
+   </div>
+   <img src="logo-branca.png" alt="Certame360 — Licitações de ponta a ponta" style="width:100%;max-width:340px;justify-self:center">
   </div>
  </div>
 </section>
@@ -325,11 +416,11 @@ th{color:var(--ink2);font-weight:500;font-size:13px}
 <footer>
  <div class="wrap">
   <div class="foot-grid">
-   <div><div class="logo" style="color:#fff">CERTAME<span>360</span></div><p style="margin-top:14px;max-width:380px">Licitações de ponta a ponta para empresas que vendem ao governo. Vender para o governo é método, não sorte.</p></div>
-   <div><p style="color:#fff;font-weight:600;margin-bottom:12px">Contato</p><p>Sapiens Parque, Florianópolis/SC<br>Atendimento em todo o Brasil<br><a href="https://wa.me/5594991893033" target="_blank" rel="noopener">(94) 99189-3033</a></p></div>
-   <div><p style="color:#fff;font-weight:600;margin-bottom:12px">Redes</p><p><a href="https://www.instagram.com/eng_lucastomaz/" target="_blank" rel="noopener">Instagram @eng_lucastomaz</a><br><a href="https://www.instagram.com/certame360/" target="_blank" rel="noopener">Instagram @certame360</a><br><a href="https://www.linkedin.com/in/lucas-tomaz-leite-719b75152/" target="_blank" rel="noopener">LinkedIn</a></p></div>
+   <div><img class="foot-logo" src="logo.png" alt="Certame360 — Licitações de ponta a ponta"><p style="margin-top:14px;max-width:380px">Licitações de ponta a ponta para empresas que vendem ao governo. Vender para o governo é método, não sorte.</p></div>
+   <div><p style="color:#fff;font-weight:700;margin-bottom:12px">Contato</p><p>Sapiens Parque, Florianópolis/SC<br>Atendimento em todo o Brasil<br><a href="https://wa.me/5594991893033" target="_blank" rel="noopener">(94) 99189-3033</a><br><a href="https://app.certame360.com.br">Portal do cliente</a></p></div>
+   <div><p style="color:#fff;font-weight:700;margin-bottom:12px">Redes</p><p><a href="https://instagram.com/eng_lucastomaz" target="_blank" rel="noopener">Instagram @eng_lucastomaz</a><br><a href="https://instagram.com/certame360" target="_blank" rel="noopener">Instagram @certame360</a><br><a href="https://www.linkedin.com/in/lucas-tomaz-leite-719b75152/" target="_blank" rel="noopener">LinkedIn</a></p></div>
   </div>
-  <p style="margin-top:48px;border-top:1px solid #2A2929;padding-top:20px">© 2026 Certame360 · Assessoria em licitações · Projeções não são garantia de resultado</p>
+  <p style="margin-top:48px;border-top:1px solid #1C2C4A;padding-top:20px">© 2026 Certame360 · Assessoria em licitações · Projeções não são garantia de resultado</p>
  </div>
 </footer>
 <a class="btn btn-gold sticky-wa" href="https://wa.me/5594991893033?text=Ol%C3%A1%2C%20quero%20o%20diagn%C3%B3stico%20da%20minha%20empresa" target="_blank" rel="noopener">Falar no WhatsApp</a>
@@ -382,7 +473,7 @@ document.getElementById('leadForm').addEventListener('submit',e=>{e.preventDefau
 const n=document.getElementById('fNome').value,em=document.getElementById('fEmpresa').value,w=document.getElementById('fWhats').value,p=document.getElementById('fPerfil').value,m=document.getElementById('fMsg').value;
 const txt='Olá, sou '+n+' da empresa '+em+'. Quero o diagnóstico da minha empresa para licitações.'+(p?' Perfil: '+p+'.':'')+(m?' '+m:'')+' Meu WhatsApp: '+w;
 window.open('https://wa.me/5594991893033?text='+encodeURIComponent(txt),'_blank');});
-const els=document.querySelectorAll('section .wrap > *, .card, .white-card, .tool');
+const els=document.querySelectorAll('section .wrap > *, .card, .white-card, .tool, .news-card');
 els.forEach((el,i)=>{el.classList.add('reveal');el.style.transitionDelay=((i%5)*50)+'ms';});
 if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.1});els.forEach(el=>io.observe(el));}
 else els.forEach(el=>el.classList.add('in'));
