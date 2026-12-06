@@ -216,6 +216,24 @@ img{height:auto}
 
 /* ===== Sem redundância de logo ===== */
 .logo-hero{display:none!important}
+
+/* ===== Celular proporcional ===== */
+@media(max-width:900px){
+ .hero{padding:56px 0 48px}
+ .hero-grid{grid-template-columns:1fr!important;gap:28px}
+ .hero h1{font-size:38px!important;line-height:1.08}
+ .hero p.lead{font-size:17px}
+ .panel{width:100%;box-sizing:border-box}
+ .row{flex-wrap:wrap;gap:8px}
+ .row .chip{margin-left:auto}
+ .stats{grid-template-columns:1fr}
+ .menu .btn{padding:0 14px;font-size:14px;white-space:nowrap}
+ .hero-ctas .btn{flex:1 1 100%;justify-content:center}
+ #cta-chat{right:12px;bottom:12px;left:12px;width:auto}
+ #cta-chat .fab{width:100%;justify-content:center}
+ .wrap{padding:0 18px}
+ section{padding:56px 0}
+}
 </style>
 </head>
 <body id="topo">
