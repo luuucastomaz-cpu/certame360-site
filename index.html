@@ -160,8 +160,6 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
 .foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
 @media(max-width:820px){.foot-grid{grid-template-columns:1fr}}
 .foot-logo{height:52px;width:auto}
-.sticky-wa{position:fixed;right:18px;bottom:18px;z-index:60;display:none}
-@media(max-width:820px){.sticky-wa{display:inline-flex}}
 .reveal{opacity:0;transform:translateY(12px);transition:opacity .55s cubic-bezier(.22,.61,.36,1),transform .55s cubic-bezier(.22,.61,.36,1)}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.reveal{transition:none;opacity:1;transform:none}.marquee-track{animation:none}}
@@ -234,6 +232,16 @@ img{height:auto}
  .wrap{padding:0 18px}
  section{padding:56px 0}
 }
+
+/* ===== Telas pequenas: sem estouro horizontal ===== */
+@media(max-width:480px){
+ .logo-img{height:32px}
+ .menu{gap:10px}
+ .menu .btn{padding:0 10px;font-size:13px}
+ .tool{padding:22px}
+ .tool-out{grid-template-columns:1fr}
+ .white-card,.card{padding:22px}
+}
 </style>
 </head>
 <body id="topo">
@@ -280,7 +288,7 @@ img{height:auto}
  </div>
 </section>
 
-<div class="marquee" aria-label="Portais monitorados"><div class="marquee-track" id="marquee">
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee">
  <span>PNCP</span><span>Compras.gov</span><span>BLL</span><span>Licitanet</span><span>BNC</span><span>Portal de Compras Públicas</span><span>Licitar Digital</span><span>e-lic SC</span>
 </div></div>
 
@@ -498,7 +506,7 @@ img{height:auto}
  <p style="color:#475569;max-width:720px">Da captação diária no PNCP ao contrato assinado: triagem com recomendação, documentos, proposta, disputa em tempo real, habilitação, recurso e contrato — com plataforma própria e aprovações humanas em cada decisão.</p>
  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:24px">
   <div style="background:#fff;border:1px solid #E2E8F0;border-radius:18px;padding:20px"><b>Assessoria completa</b><p style="color:#475569">Até 6 participações por mês, equipe jurídica e de engenharia, plataforma Certame360 incluída.</p><a href="https://wa.me/5594991893033?text=Quero%20a%20assessoria%20completa%20Certame360" target="_blank" rel="noopener">Falar com a equipe →</a></div>
-  <div style="background:#fff;border:1px solid #E2E8F0;border-radius:18px;padding:20px"><b>Diagnóstico de edital</b><p style="color:#475569">Leitura técnica do edital em 30 minutos: riscos, exequibilidade e estratégia de disputa.</p><a href="https://wa.me/5594991893033?text=Quero%20o%20diagn%C3%B3stico%20de%20edital" target="_blank" rel="noopener">Pedir diagnóstico →</a></div>
+  <div style="background:#fff;border:1px solid #E2E8F0;border-radius:18px;padding:20px"><b>Diagnóstico de edital</b><p style="color:#475569">Leitura técnica do edital em 30 minutos: riscos, exequibilidade e estratégia de disputa.</p><a href="https://wa.me/5594991893033?text=Quero%20o%20Diagn%C3%B3stico%20de%20Edital" target="_blank" rel="noopener">Pedir diagnóstico →</a></div>
   <div style="background:#fff;border:1px solid #E2E8F0;border-radius:18px;padding:20px"><b>Produtos digitais</b><p style="color:#475569">Kits prontos de habilitação, impugnação e esclarecimento para sua equipe usar hoje.</p><a href="#produtos">Ver produtos →</a></div>
  </div>
 </section>
@@ -540,7 +548,6 @@ img{height:auto}
   <p style="margin-top:48px;border-top:1px solid #1C2C4A;padding-top:20px">© 2026 Certame360 · Assessoria em licitações · Projeções não são garantia de resultado</p>
  </div>
 </footer>
-<a class="btn btn-gold sticky-wa" href="https://wa.me/5594991893033?text=Ol%C3%A1%2C%20quero%20o%20diagn%C3%B3stico%20da%20minha%20empresa" target="_blank" rel="noopener">Falar no WhatsApp</a>
 
 <script>
 const fmt=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
